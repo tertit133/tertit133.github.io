@@ -61,7 +61,11 @@ function Header() {
     <header className="header" ref={headerRef}>
       <div className="container header__inner">
         <a href="#top" className="logo" onClick={() => setOpen(false)}>
-          <span className="logo__mark">{profile.initials}</span>
+          {profile.photo ? (
+            <img className="logo__photo" src={profile.photo} alt="" aria-hidden="true" width="32" height="32" />
+          ) : (
+            <span className="logo__mark">{profile.initials}</span>
+          )}
           <span className="logo__text">{profile.name}</span>
         </a>
 
@@ -102,7 +106,11 @@ function Hero() {
     <section className="hero" id="top">
       <div className="container hero__inner">
         <div className="hero__avatar" aria-hidden="true">
-          {profile.initials}
+          {profile.photo ? (
+            <img className="hero__photo" src={profile.photo} alt="" />
+          ) : (
+            profile.initials
+          )}
         </div>
         <p className="hero__status">
           <span className="dot" /> Открыт к предложениям и заказам

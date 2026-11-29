@@ -3,14 +3,15 @@
 export const profile = {
   name: 'Адем-Тахир Алтун',
   initials: 'АА',
-  role: 'Junior Software Developer',
+  photo: '/me.png',
+  role: 'Low-level Windows Engineer / Reverse Engineering / Debugger Development',
   location: 'Пермь, Россия',
   tagline:
-    'С января 2026 года выполняю коммерческие заказы и веду собственные инструменты разработчика. Пишу на C++, C#, Python и JavaScript, работаю с Windows API, UI-фреймворками (Dear ImGui, Avalonia, WPF, React) и настраиваю CI/CD. Ищу работу в команде: офис в Перми или удалённо.',
+    'Строю low-level инструменты под Windows: отладчики, сканеры памяти, PE-анализаторы, DLL-инжекторы, декомпиляторы .NET. Стек: C++20 (ImGui/DX11, Zydis, DbgHelp), C#/.NET 8 (Avalonia/WPF, ICSharpCode.Decompiler, dnlib, Roslyn), Python (asyncio). Открыт к контрактной работе: античит, геймдев инструменты, реверс, защита софта. Remote / relocation.',
   about: [
-    'Начинающий разработчик программного обеспечения. С января 2026 года выполняю коммерческие заказы и веду задачи полного цикла: уточняю требования, согласовываю техническое задание и сроки, разрабатываю решение, вношу правки и передаю результат заказчику. Работаю с C++20 (Dear ImGui + DirectX 11, CMake с FetchContent), C# / .NET 8 (Avalonia и WPF, MVVM), Python (asyncio, aiogram) и JavaScript (React + Vite); использую Git, GitHub и GitHub Actions для автосборки каждого коммита.',
-    'Учусь в Пермском политехническом колледже на техника по компьютерным системам, выпуск 2027. Параллельно работаю техником в зале игровых автоматов и ремонтирую электронные платы на компонентном уровне — этот опыт помогает понимать аппаратную часть компьютерных и игровых систем.',
-    'Ищу позицию Junior Developer / Junior Software Engineer, чтобы расти в профессиональной команде. Готов к командной работе и дальнейшему обучению. Формат — офис в Перми или удалённо, по договорённости. Частные заказы тоже беру.',
+    'Low-level Windows Engineer / Reverse Engineering. Разрабатываю инструменты для работы с памятью, отладки, анализа бинарников и защиты ПО. Основной стек: C++20 (Dear ImGui + DirectX 11, Zydis, DbgHelp, Lua/sol2, CMake), C#/.NET 8 (Avalonia 11, WPF, ICSharpCode.Decompiler, dnlib, Roslyn Scripting), Python (asyncio, aiogram).',
+    'Открытые проекты с релизами на GitHub: MiniDbg (x64 отладчик с HW BP, PDB, Lua), CheatOS (сканер памяти в духе CE, pointer scanner), PEctor (PE32/PE32+ парсер, патчер, детектор упаковщиков), InjectorStudio (3 метода инжекта, ManualMap, детектор API-хуков), DotPeekLite (декомпилятор .NET, side-by-side C#/IL, diff, деобфускация), AutoMate (автоматизация Windows, C# скриптинг, cron). Все проекты собираются в CI (GitHub Actions, windows-2022).',
+    'Учусь в Пермском политехническом колледже (техник по компьютерным системам, выпуск 2027). Параллельно работаю техником игровых автоматов — компонентный ремонт плат, диагностика электроники. Ищу контрактную работу: anti-cheat, game tools, malware analysis, software protection. Remote / relocation possible. English B2.',
   ],
   telegram: 'https://t.me/tertit133',
   telegramHandle: '@tertit133',
