@@ -33,6 +33,8 @@ export const projects = [
       'CI на GitHub Actions собирает Windows-билд на каждый коммит.',
     ],
     stack: ['C++20', 'ImGui', 'DX11', 'Zydis', 'DbgHelp', 'Lua 5.4', 'sol2', 'CMake'],
+    image: '/projects/minidbg.svg',
+    imageAlt: 'MiniDbg: регистры, дизассемблер с Zydis, стек вызовов с PDB, список модулей',
     code: 'https://github.com/tertit133/minidbg',
   },
   {
@@ -48,6 +50,8 @@ export const projects = [
       'Чтение и запись CheatEngine .CT XML — совместимо с существующими таблицами сообщества.',
     ],
     stack: ['C++20', 'ImGui', 'DX11', 'pugixml', 'CMake'],
+    image: '/projects/cheatos.svg',
+    imageAlt: 'CheatOS: сканер памяти, результаты сканирования, закладки с указателями',
     code: 'https://github.com/tertit133/cheatos',
   },
   {
@@ -63,6 +67,8 @@ export const projects = [
       'Дизассемблер точки входа через Zydis, двойной клик — переход на байты в hex.',
     ],
     stack: ['C++20', 'ImGui', 'DX11', 'Zydis', 'CMake'],
+    image: '/projects/pector.svg',
+    imageAlt: 'PEctor: дерево PE-структуры, хекс-дамп с подсветкой, импорты, детекция упаковщиков',
     code: 'https://github.com/tertit133/pector',
   },
   {
@@ -78,6 +84,8 @@ export const projects = [
       'Avalonia UI — кросс-платформенный MVVM с ReactiveUI.',
     ],
     stack: ['C# · .NET 8', 'Avalonia 11', 'ReactiveUI', 'PeNet', 'P/Invoke', 'Win32'],
+    image: '/projects/injectorstudio.svg',
+    imageAlt: 'InjectorStudio: выбор метода инжекции, инспектор процессов с модулями/тредами, детектор API-хуков',
     code: 'https://github.com/tertit133/injectorstudio',
   },
   {
@@ -93,6 +101,8 @@ export const projects = [
       'Экспорт всех типов в .cs-файлы с разбивкой по namespaces — удобно версионировать обфусцированные бинарники.',
     ],
     stack: ['C# · .NET 8', 'Avalonia 11', 'AvaloniaEdit', 'ICSharpCode.Decompiler', 'dnlib'],
+    image: '/projects/dotpeeklite.svg',
+    imageAlt: 'DotPeekLite: дерево сборок, декомпилированный C# рядом с IL, diff режима версий, подсказки деобфускации',
     code: 'https://github.com/tertit133/dotpeeklite',
   },
   {
@@ -108,6 +118,8 @@ export const projects = [
       'WPF с тёмной темой, dark palette без зависимостей от тяжёлых theme-пакетов.',
     ],
     stack: ['C# · .NET 8', 'WPF', 'CommunityToolkit.Mvvm', 'Roslyn Scripting', 'Win32 hooks'],
+    image: '/projects/automate.svg',
+    imageAlt: 'AutoMate: список макросов/скриптов, редактор макросов с действиями, C# скриптовый редактор, планировщик cron',
     code: 'https://github.com/tertit133/automate',
   },
 ];

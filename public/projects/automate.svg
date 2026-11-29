@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#1a1a2e"/>
+  <rect x="50" y="40" width="1100" height="660" rx="8" fill="#1e1e2e" stroke="#3d3d5c" stroke-width="1"/>
+  <rect x="50" y="40" width="1100" height="36" fill="#252536" rx="8"/>
+  <text x="80" y="64" font-family="Segoe UI, sans-serif" font-size="13" fill="#cdd6f4" font-weight="500">AutoMate — Windows Automation Studio</text>
+  <rect x="1096" y="46" width="46" height="24" rx="4" fill="transparent" stroke="#4a4a6a" stroke-width="1"/>
+  <text x="1119" y="63" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4" text-anchor="middle" font-weight="600">✕</text>
+  <rect x="1048" y="46" width="46" height="24" rx="4" fill="transparent" stroke="#4a4a6a" stroke-width="1"/>
+  <text x="1071" y="63" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4" text-anchor="middle">☐</text>
+  <rect x="1000" y="46" width="46" height="24" rx="4" fill="transparent" stroke="#4a4a6a" stroke-width="1"/>
+  <text x="1023" y="63" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4" text-anchor="middle">🗕</text>
+  <rect x="60" y="90" width="1080" height="28" fill="#252536" rx="4"/>
+  <text x="80" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">File</text>
+  <text x="130" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">Edit</text>
+  <text x="190" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">View</text>
+  <text x="250" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">Macro</text>
+  <text x="320" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">Script</text>
+  <text x="390" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">Schedule</text>
+  <text x="470" y="110" font-family="Segoe UI, sans-serif" font-size="12" fill="#cdd6f4">Help</text>
+  <rect x="60" y="125" width="320" height="575" fill="#181828" rx="4" stroke="#3d3d5c" stroke-width="1"/>
+  <text x="80" y="155" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Macros</text>
+  <text x="80" y="185" font-family="Consolas, monospace" font-size="11" fill="#22c55e">● daily_farm  (Ctrl+Shift+F)</text>
+  <text x="100" y="205" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  47 actions  •  2m 13s  •  Loop: ∞</text>
+  <text x="80" y="230" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">● login_sequence  (Ctrl+Shift+L)</text>
+  <text x="100" y="250" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  12 actions  •  8s  •  Once</text>
+  <text x="80" y="275" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">● inventory_sort  (Ctrl+Shift+I)</text>
+  <text x="100" y="295" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  89 actions  •  1m 45s  •  Loop: 3x</text>
+  <text x="80" y="320" font-family="Consolas, monospace" font-size="11" fill="#8a9ba8">  [New Macro...]</text>
+  <text x="80" y="355" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Scripts (C#)</text>
+  <text x="80" y="385" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">● auto_heal.cs</text>
+  <text x="100" y="405" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  if (Health < 30) Keyboard.Press(Key.F1);</text>
+  <text x="80" y="430" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">● boss_rotation.cs</text>
+  <text x="100" y="450" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  while (Target.Exists) { Cast(1); Wait(1.5); }</text>
+  <text x="80" y="475" font-family="Consolas, monospace" font-size="11" fill="#8a9ba8">  [New Script...]</text>
+  <text x="80" y="510" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Global Hotkeys</text>
+  <text x="80" y="535" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  Ctrl+Shift+F  →  daily_farm (toggle)</text>
+  <text x="80" y="555" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  Ctrl+Shift+L  →  login_sequence</text>
+  <text x="80" y="575" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  Ctrl+Shift+X  →  STOP ALL</text>
+  <text x="80" y="610" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Scheduler (Cron)</text>
+  <text x="80" y="635" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  0  6  *  *  *  →  daily_farm</text>
+  <text x="80" y="655" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  */30  *  *  *  *  →  auto_heal</text>
+  <rect x="390" y="125" width="750" height="575" fill="#181828" rx="4" stroke="#3d3d5c" stroke-width="1"/>
+  <text x="410" y="155" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Macro Editor  (daily_farm)</text>
+  <rect x="410" y="165" width="710" height="30" fill="#252536" rx="3"/>
+  <text x="420" y="187" font-family="Consolas, monospace" font-size="11" fill="#8a9ba8">#  │  Action          │  Target           │  Params              │  Delay</text>
+  <text x="420" y="215" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  1  │  Mouse.Click     │  (1240, 380)      │  Left, 1x            │  0.5s</text>
+  <text x="420" y="235" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  2  │  Keyboard.Type   │  —                │  "daily"             │  0.2s</text>
+  <text x="420" y="255" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  3  │  Keyboard.Press  │  Enter            │  —                   │  1.0s</text>
+  <text x="420" y="275" font-family="Consolas, monospace" font-size="11" fill="#4ec9b0">  4  │  Wait.Image      │  btn_claim.png    │  0.95 similarity     │  5.0s</text>
+  <text x="420" y="295" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  5  │  Mouse.Click     │  (960, 540)       │  Left, 1x            │  0.5s</text>
+  <text x="420" y="315" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  6  │  Script.Call     │  auto_heal.cs     │  —                   │  0.0s</text>
+  <text x="420" y="335" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  7  │  Loop.Start      │  47               │  back to #1          │  0.0s</text>
+  <text x="410" y="370" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Script Editor  (auto_heal.cs)</text>
+  <rect x="410" y="380" width="710" height="300" fill="#1a1a2e" rx="3" stroke="#3d3d5c"/>
+  <text x="420" y="405" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">using AutoMate.API;</text>
+  <text x="420" y="425" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">using System;</text>
+  <text x="420" y="445" font-family="Consolas, monospace" font-size="11" fill="#4ec9b0">public class AutoHeal : IScript</text>
+  <text x="420" y="465" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">{</text>
+  <text x="440" y="485" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">public void Run(IMacroContext ctx)</text>
+  <text x="440" y="505" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">{</text>
+  <text x="460" y="525" font-family="Consolas, monospace" font-size="11" fill="#4ec9b0">var hp = Memory.Read<int>(ctx.Process, "player_health");</text>
+  <text x="460" y="545" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">if (hp < 30) Keyboard.Press(Key.F1);</text>
+  <text x="440" y="565" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">}</text>
+  <text x="420" y="585" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">}</text>
+  <text x="410" y="620" font-family="Segoe UI, sans-serif" font-size="12" fill="#4ec9b0">▸ Recording  (F9 to start/stop)</text>
+  <text x="420" y="645" font-family="Consolas, monospace" font-size="11" fill="#22c55e">  ● REC  00:12.34  •  23 events captured  •  SendInput replay</text>
+  <text x="420" y="665" font-family="Consolas, monospace" font-size="11" fill="#cdd6f4">  Last: Mouse.Click(1240,380)  →  0.52s  →  Keyboard.Type("daily")</text>
+</svg>
